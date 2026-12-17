@@ -1,0 +1,16 @@
+court-record-map/
+!skills/court-record-map/
+!skills/court-record-map/**
+skills/court-record-map/**/court-record-map/
+.env
+.env.*
+*.env
+secrets/
+*.pdf
+court-record-map-saida/
+processamento-decisao/
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+!docs/example/*.pdf

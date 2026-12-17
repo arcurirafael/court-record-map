@@ -1,0 +1,10 @@
+Archivo (Archivo_normal.woff2, Version 2.001)
+Copyright 2020 The Archivo Project Authors (https://github.com/Omnibus-Type/Archivo)
+Omnibus-Type
+
+EB Garamond (EBGaramond_normal.woff2, Version 1.003)
+Copyright 2017 The EB Garamond Project Authors (https://github.com/octaviopardo/EBGaramond12)
+Georg Duffner & Octavio Pardo
+
+Both fonts are distributed under the SIL Open Font License, Version 1.1.
+See OFL.txt for the full license text.

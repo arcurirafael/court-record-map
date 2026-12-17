@@ -1,0 +1,2 @@
+# Opcional para ler PDFs sem Poppler. Também usado pela suíte de testes.
+pymupdf>=1.24.0
